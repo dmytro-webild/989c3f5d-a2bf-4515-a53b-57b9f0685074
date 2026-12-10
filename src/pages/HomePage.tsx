@@ -47,49 +47,41 @@ export default function HomePage() {
           items={[
             {
               name: "Assiette Kebab",
-              price: "14,50 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-chicken-kebab-with-tomato-sauce-served-with-yogurt-fries-pickles-vegetables_141793-2122.jpg",
               imageAlt: "Top view of chicken kebab with tomato sauce served with yogurt fries pickles and vegetables"
             },
             {
               name: "Sandwich Grec",
-              price: "9,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/side-view-mini-cutlet-with-melted-cheese-chopped-vegetable-salad-pickles-sauceon-wooden-platter_140725-12174.jpg",
               imageAlt: "Side view of mini cutlet with melted cheese chopped vegetable salad pickles and sauceon wooden platter"
             },
             {
               name: "Adana Kebab",
-              price: "15,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-chicken-skewers-cutting-board-with-sauces-tomatoes_23-2148699115.jpg",
               imageAlt: "High angle chicken skewers on cutting board with sauces and tomatoes"
             },
             {
               name: "Grillade Mixte",
-              price: "18,50 €",
               imageSrc: "https://img.b2bpic.net/free-photo/chicken-kebab-tomato-pepper-sumakh-sauce_141793-16728.jpg",
               imageAlt: "Chicken kebab tomato pepper sumakh sauce"
             },
             {
               name: "Chicken Curry",
-              price: "13,50 €",
               imageSrc: "https://img.b2bpic.net/free-photo/beef-meat-slices-stew-tomato-sauce-with-onions-bell-peppers-served-white-plate-with-basilic-black-pepper_114579-188.jpg",
               imageAlt: "Beef meat slices stew in tomato sauce with onions and bell peppers. Served in white plate with basilic, black pepper . "
             },
             {
               name: "Côtelettes Agneau",
-              price: "17,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/roast-steak_1417-162.jpg",
               imageAlt: "roast steak"
             },
             {
               name: "Iskender Kebab",
-              price: "16,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-sweet-delicious-halva-yummy-eastern-sweet-dessert-inside-plate-dark-surface_140725-19810.jpg",
               imageAlt: "A top view sweet delicious halva yummy eastern sweet dessert inside plate on the dark surface"
             },
             {
               name: "Baklava Maison",
-              price: "4,50 €",
               imageSrc: "https://img.b2bpic.net/free-photo/caucasian-pakhlava-wooden-platter-with-dry-figs-dates_114579-26489.jpg",
               imageAlt: "Caucasian pakhlava on wooden platter with dry figs and dates."
             }
@@ -111,8 +103,6 @@ export default function HomePage() {
             {
               label: "Sur le pouce",
               name: "Formule Sandwich Grec",
-              price: "11,50 €",
-              period: "par personne",
               features: [
                 "Sandwich au choix sur pain pita",
                 "Frites maison croustillantes",
@@ -126,8 +116,6 @@ export default function HomePage() {
             {
               label: "Assiette signature",
               name: "Formule Assiette Kebab",
-              price: "16,00 €",
-              period: "par personne",
               features: [
                 "Viande de kebab faite maison",
                 "Riz traditionnel et bulgur",
@@ -142,8 +130,6 @@ export default function HomePage() {
             {
               label: "Spécialité gril",
               name: "Formule Grillade Mixte",
-              price: "21,00 €",
-              period: "par personne",
               features: [
                 "Sélection de viandes grillées",
                 "Accompagnements au choix",
@@ -165,8 +151,8 @@ export default function HomePage() {
           sticker="Fait maison"
           items={[
             {
-              value: "10-20 €",
-              label: "prix moyen par personne",
+              value: "100%",
+              label: "fait maison au quotidien",
               imageSrc: "https://img.b2bpic.net/free-photo/side-view-traditional-turkish-iskender-doner-with-yogurt-plate_140725-10333.jpg",
               imageAlt: "Side view of traditional turkish iskender doner with yogurt on plate"
             },
