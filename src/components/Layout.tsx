@@ -11,7 +11,7 @@ export default function Layout() {
           navItems={[
             {
               name: "Notre Carte",
-              href: "#product"
+              href: "#menu-mirror-section"
             },
             {
               name: "Formules",

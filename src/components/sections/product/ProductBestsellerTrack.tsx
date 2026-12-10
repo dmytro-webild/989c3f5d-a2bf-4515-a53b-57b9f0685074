@@ -72,12 +72,17 @@ const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: 
       style={reduce ? undefined : { rotateY, scale, originX, transformPerspective: 1400 }}
       className="w-[min(68vw,20rem)] lg:w-[min(24vw,calc(100svh-22rem))]"
     >
-      <div className="relative aspect-square w-full overflow-hidden rounded-[var(--radius-image)] bg-muted">
+      <div className="relative aspect-square w-full overflow-hidden rounded-[var(--radius-image)] bg-muted group">
         <Media src={item.imageSrc} alt={item.imageAlt ?? item.name} loading="lazy" decoding="async" draggable={false} className="absolute inset-0 size-full object-cover" />
+        {item.price && (
+          <div className="absolute top-3 right-3 z-10 rounded-full bg-primary px-3 py-1 font-mono text-[length:var(--text-small)] font-bold text-primary-foreground shadow-md backdrop-blur-sm">
+            {item.price}
+          </div>
+        )}
       </div>
       <div className="mt-4 flex items-baseline justify-between gap-4">
         <p className="min-w-0 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-foreground [overflow-wrap:anywhere] before:content-['/']">{item.name}</p>
-        {item.price && <p className="shrink-0 font-mono text-[length:var(--text-label)] text-muted-foreground">{item.price}</p>}
+        {item.price && <p className="shrink-0 font-mono text-[length:var(--text-label)] font-bold text-primary">{item.price}</p>}
       </div>
     </motion.div>
   );
