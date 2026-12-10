@@ -50,7 +50,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "3 Brochettes",
     price: "17,80 €",
     description: "Brochettes de viandes sélectionnées au grill",
-    imageSrc: "https://img.b2bpic.net/free-photo/side-view-lamb-saj-grilled-lamb-ribs-with-onion-bell-pepper-tomatoes-hot-green-pepper-pita-with-dried-barberry_141793-3656.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/local-food-beef-kebab-with-savalan-red-wine_114579-2497.jpg",
     category: "assiettes",
   },
   {
@@ -64,7 +64,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "Assiette Falafel",
     price: "12,00 €",
     description: "Falafels dorés faits maison, humus & crudités fraîches",
-    imageSrc: "https://img.b2bpic.net/free-photo/lule-kebab-fried-potato-with-vegetables-onion_141793-688.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/fresh-vegetables-plate-perfect-salad-generated-by-ai_188544-18116.jpg",
     badge: "Végétarien",
     category: "assiettes",
   },
@@ -116,7 +116,7 @@ const MENU_ITEMS: MenuItem[] = [
     price: "10,50 €",
     formulePrice: "9,50 €",
     description: "Pain brioché, viande rôtie, légumes grillés & sauce blanche",
-    imageSrc: "https://img.b2bpic.net/free-photo/delicious-burger-with-fresh-ingredients_23-2150857908.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/view-delicious-shawarma-dish_23-2151805498.jpg",
     badge: "Tendance",
     category: "burgers",
   },
@@ -124,7 +124,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "Burger Bœuf Fait Maison",
     price: "10,50 €",
     description: "Steak haché pur bœuf, cheddar fondant & condiment maison",
-    imageSrc: "https://img.b2bpic.net/free-photo/front-view-tasty-meat-burger-with-cheese-and-fries-on-dark-background_140725-89549.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/big-sandwich-hamburger-with-juicy-beef-burger-cheese-tomato-red-onion-wooden-table_2829-19636.jpg",
     category: "burgers",
   },
   {
@@ -132,7 +132,7 @@ const MENU_ITEMS: MenuItem[] = [
     price: "9,50 €",
     formulePrice: "10,50 €",
     description: "Tacos gratiné avec frites et notre sauce fromagère maison",
-    imageSrc: "https://img.b2bpic.net/free-photo/mexican-tacos-with-beef-and-sauce_140725-1031.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/view-tasty-shawarma-dish_23-2151805468.jpg",
     category: "burgers",
   },
   {
@@ -163,7 +163,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "Tiramisu & Tartes",
     price: "3,50 €",
     description: "Tiramisu fait maison, Tarte aux daims ou Tarte aux noix",
-    imageSrc: "https://img.b2bpic.net/free-photo/sweet-chocolate-cake-slice-plate_140725-452.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-colomba-with-pistachio_23-2149341714.jpg",
     category: "desserts",
   },
 ];
