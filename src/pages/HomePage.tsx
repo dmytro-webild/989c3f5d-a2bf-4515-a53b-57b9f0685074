@@ -47,49 +47,41 @@ export default function HomePage() {
           items={[
             {
               name: "Assiette Kebab",
-              price: "16 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-chicken-kebab-with-tomato-sauce-served-with-yogurt-fries-pickles-vegetables_141793-2122.jpg",
               imageAlt: "Top view of chicken kebab with tomato sauce served with yogurt fries pickles and vegetables"
             },
             {
               name: "Sandwich Grec",
-              price: "10 €",
               imageSrc: "https://img.b2bpic.net/free-photo/side-view-mini-cutlet-with-melted-cheese-chopped-vegetable-salad-pickles-sauceon-wooden-platter_140725-12174.jpg",
               imageAlt: "Side view of mini cutlet with melted cheese chopped vegetable salad pickles and sauceon wooden platter"
             },
             {
               name: "Adana Kebab",
-              price: "15 €",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-chicken-skewers-cutting-board-with-sauces-tomatoes_23-2148699115.jpg",
               imageAlt: "High angle chicken skewers on cutting board with sauces and tomatoes"
             },
             {
               name: "Grillade Mixte",
-              price: "19 €",
               imageSrc: "https://img.b2bpic.net/free-photo/chicken-kebab-tomato-pepper-sumakh-sauce_141793-16728.jpg",
               imageAlt: "Chicken kebab tomato pepper sumakh sauce"
             },
             {
               name: "Chicken Curry",
-              price: "14 €",
               imageSrc: "https://img.b2bpic.net/free-photo/beef-meat-slices-stew-tomato-sauce-with-onions-bell-peppers-served-white-plate-with-basilic-black-pepper_114579-188.jpg",
               imageAlt: "Beef meat slices stew in tomato sauce with onions and bell peppers. Served in white plate with basilic, black pepper . "
             },
             {
               name: "Côtelettes Agneau",
-              price: "18 €",
               imageSrc: "https://img.b2bpic.net/free-photo/roast-steak_1417-162.jpg",
               imageAlt: "roast steak"
             },
             {
               name: "Iskender Kebab",
-              price: "17 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-sweet-delicious-halva-yummy-eastern-sweet-dessert-inside-plate-dark-surface_140725-19810.jpg",
               imageAlt: "A top view sweet delicious halva yummy eastern sweet dessert inside plate on the dark surface"
             },
             {
               name: "Baklava Maison",
-              price: "6 €",
               imageSrc: "https://img.b2bpic.net/free-photo/caucasian-pakhlava-wooden-platter-with-dry-figs-dates_114579-26489.jpg",
               imageAlt: "Caucasian pakhlava on wooden platter with dry figs and dates."
             }
@@ -111,8 +103,6 @@ export default function HomePage() {
             {
               label: "Sur le pouce",
               name: "Formule Sandwich Grec",
-              price: "12 €",
-              period: "par personne",
               features: [
                 "Sandwich au choix sur pain pita",
                 "Frites maison croustillantes",
@@ -126,8 +116,6 @@ export default function HomePage() {
             {
               label: "Assiette signature",
               name: "Formule Assiette Kebab",
-              price: "16 €",
-              period: "par personne",
               features: [
                 "Viande de kebab faite maison",
                 "Riz traditionnel et bulgur",
@@ -142,8 +130,6 @@ export default function HomePage() {
             {
               label: "Spécialité gril",
               name: "Formule Grillade Mixte",
-              price: "19 €",
-              period: "par personne",
               features: [
                 "Sélection de viandes grillées",
                 "Accompagnements au choix",
@@ -178,9 +164,8 @@ export default function HomePage() {
               imageAlt: "Top view of lule kebab with red onions on a wooden board"
             },
             {
-              value: "10–20",
-              suffix: "€",
-              label: "prix moyen par personne",
+              value: "7j/7",
+              label: "service continu jusqu'à 23h45",
               imageSrc: "https://img.b2bpic.net/free-photo/preparation-mexican-beef-stripes-with-vegetables-tortilla-healthy-lunch_23-2148042466.jpg",
               imageAlt: "Preparation of mexican beef stripes with vegetables in tortilla for healthy lunch"
             }
@@ -210,7 +195,7 @@ export default function HomePage() {
             {
               name: "Maxime Girard",
               caption: "Amateur de grillades turques",
-              quote: "Excellent rapport qualité-prix en plein Paris. Les côtelettes d'agneau sont tendres et parfaites.",
+              quote: "Excellente qualité en plein Paris. Les côtelettes d'agneau sont tendres et parfaites.",
               imageSrc: "https://img.b2bpic.net/free-photo/man-with-drink_1098-14107.jpg",
               imageAlt: "Man with drink"
             },
