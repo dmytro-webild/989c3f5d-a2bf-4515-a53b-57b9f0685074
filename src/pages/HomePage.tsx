@@ -1,5 +1,6 @@
 import HeroWordmarkWindow from "@/components/sections/hero/HeroWordmarkWindow";
 import ProductBestsellerTrack from "@/components/sections/product/ProductBestsellerTrack";
+import MenuMirrorGrid from "@/components/sections/product/MenuMirrorGrid";
 import PricingWorkshopTickets from "@/components/sections/pricing/PricingWorkshopTickets";
 import MetricsStickerBand from "@/components/sections/metrics/MetricsStickerBand";
 import TestimonialVideoCoverflow from "@/components/sections/testimonial/TestimonialVideoCoverflow";
@@ -47,62 +48,76 @@ export default function HomePage() {
           items={[
             {
               name: "Assiette Kebab",
+              price: "12,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-chicken-kebab-with-tomato-sauce-served-with-yogurt-fries-pickles-vegetables_141793-2122.jpg",
-              imageAlt: "Top view of chicken kebab with tomato sauce served with yogurt fries pickles and vegetables"
+              imageAlt: "Assiette Kebab"
             },
             {
               name: "Sandwich Grec",
+              price: "8,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/side-view-mini-cutlet-with-melted-cheese-chopped-vegetable-salad-pickles-sauceon-wooden-platter_140725-12174.jpg",
-              imageAlt: "Side view of mini cutlet with melted cheese chopped vegetable salad pickles and sauceon wooden platter"
+              imageAlt: "Sandwich Grec"
             },
             {
               name: "Adana Kebab",
+              price: "13,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-chicken-skewers-cutting-board-with-sauces-tomatoes_23-2148699115.jpg",
               imageAlt: "High angle chicken skewers on cutting board with sauces and tomatoes"
             },
             {
               name: "Grillade Mixte",
+              price: "17,80 €",
               imageSrc: "https://img.b2bpic.net/free-photo/chicken-kebab-tomato-pepper-sumakh-sauce_141793-16728.jpg",
               imageAlt: "Chicken kebab tomato pepper sumakh sauce"
             },
             {
               name: "Chicken Curry",
+              price: "13,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/beef-meat-slices-stew-tomato-sauce-with-onions-bell-peppers-served-white-plate-with-basilic-black-pepper_114579-188.jpg",
-              imageAlt: "Beef meat slices stew in tomato sauce with onions and bell peppers. Served in white plate with basilic, black pepper . "
+              imageAlt: "Chicken Curry"
             },
             {
               name: "Côtelettes Agneau",
+              price: "15,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/roast-steak_1417-162.jpg",
               imageAlt: "roast steak"
             },
             {
               name: "Iskender Kebab",
+              price: "15,00 €",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-sweet-delicious-halva-yummy-eastern-sweet-dessert-inside-plate-dark-surface_140725-19810.jpg",
-              imageAlt: "A top view sweet delicious halva yummy eastern sweet dessert inside plate on the dark surface"
+              imageAlt: "Iskender Kebab"
             },
             {
               name: "Baklava Maison",
+              price: "3,50 €",
               imageSrc: "https://img.b2bpic.net/free-photo/caucasian-pakhlava-wooden-platter-with-dry-figs-dates_114579-26489.jpg",
               imageAlt: "Caucasian pakhlava on wooden platter with dry figs and dates."
             }
           ]}
           button={{
-            text: "Réserver une table",
-            href: "#contact-reserve-form"
+            text: "Commander",
+            href: "#menu-mirror"
           }}
         />
+      </div>
+
+      <div id="menu-mirror-section" data-webild-section="MenuMirrorGrid" data-webild-section-id="MenuMirrorGrid-1" data-section="menu-mirror">
+        <MenuMirrorGrid />
       </div>
 
       <div id="pricing-workshop-tickets" data-webild-section="PricingWorkshopTickets" data-webild-section-id="PricingWorkshopTickets-1" data-section="pricing-workshop-tickets">
         <PricingWorkshopTickets
           label="Nos formules"
           title="Menus et assiettes gourmandes"
-          description="Des formules complètes préparées chaque jour avec notre viande marinée maison et du pain chaud."
-          featuredTag="Choix populaire"
+          description="Les formules complètes préparées chaque jour avec notre viande marinée maison, nos frites croustillantes et nos boissons au choix."
+          featuredTag="Incontournable"
           items={[
             {
-              label: "Sur le pouce",
+              label: "Choix populaire",
               name: "Formule Sandwich Grec",
+              price: "9,50 €",
+              period: "Sandwich seul : 8,00 €",
               features: [
                 "Sandwich au choix sur pain pita",
                 "Frites maison croustillantes",
@@ -114,30 +129,34 @@ export default function HomePage() {
               }
             },
             {
-              label: "Assiette signature",
-              name: "Formule Assiette Kebab",
+              label: "Sur le pouce",
+              name: "Assiette Döner Kebab Fait Maison",
+              price: "12,00 €",
+              period: "Sur place ou à emporter",
               features: [
-                "Viande de kebab faite maison",
-                "Riz traditionnel et bulgur",
-                "Salade fraîche et sauces maison"
+                "Viande de broche faite maison chaque matin",
+                "Accompagnement riz traditionnel et bulgur",
+                "Salade fraîche et sauces maison au choix"
               ],
               cta: {
-                text: "Réserver",
+                text: "Réserver une table",
                 href: "#contact-reserve-form"
               },
               featured: true
             },
             {
-              label: "Spécialité gril",
-              name: "Formule Grillade Mixte",
+              label: "Grillade d'Exception",
+              name: "Formule Grillades Mixte",
+              price: "17,80 €",
+              period: "Au charbon de bois",
               features: [
-                "Sélection de viandes grillées",
-                "Accompagnements au choix",
-                "Thé turc offert en fin de repas"
+                "Brochettes d'agneau, poulet et adana grillées",
+                "Riz, bulgur, salade composée et frites",
+                "Pain chaud et thé turc offert"
               ],
               cta: {
-                text: "Nous contacter",
-                href: "#contact-reserve-form"
+                text: "Découvrir la carte",
+                href: "#menu-mirror"
               }
             }
           ]}
