@@ -89,7 +89,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "Assiette Merguez",
     price: "13,00 €",
     description: "Merguez artisanales dorées au charbon de bois",
-    imageSrc: "https://img.b2bpic.net/free-photo/side-view-lamb-saj-grilled-lamb-ribs-with-onion-bell-pepper-tomatoes-hot-green-pepper-pita-with-dried-barberry_141793-3656.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/kebab-set-sliced-onions_140725-6232.jpg",
     category: "assiettes",
   },
   {
@@ -134,7 +134,7 @@ const MENU_ITEMS: MenuItem[] = [
     name: "Grill Istanbul",
     price: "17,80 €",
     description: "La grande spécialité mixte de grillades cuites au charbon de bois",
-    imageSrc: "https://img.b2bpic.net/free-photo/lule-kebab-fried-potato-with-vegetables-onion_141793-688.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/assorted-grilled-skewers-hot-coals_84443-72356.jpg",
     badge: "Maison",
     category: "assiettes",
   },
@@ -258,7 +258,7 @@ const MENU_ITEMS: MenuItem[] = [
     price: "7,00 €",
     formulePrice: "8,00 € (Frites)",
     description: "Merguez artisanales grillées au charbon en sandwich",
-    imageSrc: "https://img.b2bpic.net/free-photo/side-view-lamb-saj-grilled-lamb-ribs-with-onion-bell-pepper-tomatoes-hot-green-pepper-pita-with-dried-barberry_141793-3656.jpg?_wi=2",
+    imageSrc: "https://img.b2bpic.net/free-photo/side-view-sandwich-white-bread-with-meat-cutlets-fresh-tomato-pickled-cucumber-board_141793-5082.jpg",
     category: "sandwichs",
   },
   {
