@@ -20,22 +20,27 @@ export default function HomePage() {
           "https://img.b2bpic.net/free-photo/iskender-kebab-with-fried-tomatoes_140725-362.jpg"
         ]}
         label="/ Broche artisanale en préparation"
-        caption="/ Restaurant turc au cœur du Sentier"
+        caption="/ Restaurant turc Le Paristanbul à Joinville-le-Pont"
       />
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="Kebab artisanal"
-          description="Grillades et kebabs faits maison au 37 Rue des Petits Carreaux Paris 2ème."
+          description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Commandes & WhatsApp : ."
           imageSrc="https://img.b2bpic.net/free-photo/top-view-lamb-doner-slices-placed-flatbread-with-green-salad-onions_140725-5141.jpg"
           imageAlt="lamb doner slices on flatbread"
-          leftLabel="/Paris 2ème Sentier"
-          rightLabel="/Découvrir"
+          leftLabel="/Joinville-le-Pont"
+          rightLabel="/Tél & WhatsApp : 06 99 38 59 95"
           marquee={[
             "Kebab fait maison",
             "Grillades au charbon",
-            "Broche artisanale"
+            "Broche artisanale",
+            "WhatsApp : "
           ]}
+          primaryButton={{
+            text: "WhatsApp & Commandes : ",
+            href: "https://wa.me/33699385995"
+          }}
           introDelay={3}
           handoff
         />
@@ -96,8 +101,8 @@ export default function HomePage() {
             }
           ]}
           button={{
-            text: "Commander",
-            href: "#menu-mirror"
+            text: "Commander par WhatsApp )",
+            href: "https://wa.me/33699385995"
           }}
         />
       </div>
@@ -124,8 +129,8 @@ export default function HomePage() {
                 "Boisson fraîche au choix"
               ],
               cta: {
-                text: "Commander",
-                href: "tel:0142334979"
+                text: "Commander au ",
+                href: ""
               }
             },
             {
@@ -139,8 +144,8 @@ export default function HomePage() {
                 "Salade fraîche et sauces maison au choix"
               ],
               cta: {
-                text: "Réserver une table",
-                href: "#contact-reserve-form"
+                text: "Commander via WhatsApp",
+                href: "https://wa.me/33699385995"
               },
               featured: true
             },
@@ -155,8 +160,8 @@ export default function HomePage() {
                 "Pain chaud et thé turc offert"
               ],
               cta: {
-                text: "Découvrir la carte",
-                href: "#menu-mirror"
+                text: "Itinéraire Google Maps",
+                href: "https://www.google.com/maps/dir/?api=1&destination=6+rue+jean+mermoz+Joinville+le+pont"
               }
             }
           ]}
@@ -184,7 +189,7 @@ export default function HomePage() {
             },
             {
               value: "7j/7",
-              label: "service continu jusqu'à 23h45",
+              label: "service continu à Joinville-le-Pont",
               imageSrc: "https://img.b2bpic.net/free-photo/preparation-mexican-beef-stripes-with-vegetables-tortilla-healthy-lunch_23-2148042466.jpg",
               imageAlt: "Preparation of mexican beef stripes with vegetables in tortilla for healthy lunch"
             }
@@ -199,14 +204,14 @@ export default function HomePage() {
           items={[
             {
               name: "Romain Garnier",
-              caption: "Client local dans le 2ème",
+              caption: "Client à Joinville-le-Pont",
               quote: "La broche faite maison change tout. La viande est juteuse et assaisonnée juste comme il faut.",
               imageSrc: "https://img.b2bpic.net/free-photo/handsome-tattooed-man-summer-terrace-city-cafe-is-drinking-wine-street-cafe_1321-20.jpg",
               imageAlt: "Handsome tattooed man on a summer terrace in a city cafe is drinking wine. Street Cafe."
             },
             {
               name: "Inès Fournier",
-              caption: "Habituée du quartier Sentier",
+              caption: "Habituée de Joinville-le-Pont",
               quote: "Une assiette kebab très copieuse avec des produits frais. Le service est rapide même le midi.",
               imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-young-woman-sitting-table-with-takeaway-coffee-cup-wooden-table_23-2148148125.jpg",
               imageAlt: "Portrait of a smiling young woman sitting at table with takeaway coffee cup on wooden table"
@@ -214,13 +219,13 @@ export default function HomePage() {
             {
               name: "Maxime Girard",
               caption: "Amateur de grillades turques",
-              quote: "Excellente qualité en plein Paris. Les côtelettes d'agneau sont tendres et parfaites.",
+              quote: "Excellente qualité à Joinville-le-Pont. Les côtelettes d'agneau sont tendres et parfaites.",
               imageSrc: "https://img.b2bpic.net/free-photo/man-with-drink_1098-14107.jpg",
               imageAlt: "Man with drink"
             },
             {
               name: "Lucie Roux",
-              caption: "Cliente au 37 Rue des Petits",
+              caption: "Cliente au 6 Rue Jean Mermoz",
               quote: "Un accueil chaleureux et une super équipe. On y revient toujours avec plaisir entre collègues.",
               imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-smiley-woman-spending-time-outdoors_23-2150361017.jpg",
               imageAlt: "Medium shot smiley woman spending time outdoors"
@@ -240,7 +245,7 @@ export default function HomePage() {
         <FaqSlashList
           label="/Informations"
           title="Avant de nous rendre visite"
-          description="Les précisions essentielles sur nos horaires, nos formules et l'accueil au 37 Rue des Petits Carreaux."
+          description="Les précisions essentielles sur nos horaires, nos formules et l'accueil au 6 Rue Jean Mermoz, Joinville-le-Pont."
           sticker="recettes maison"
           items={[
             {
@@ -256,8 +261,8 @@ export default function HomePage() {
               description: "Absolument. Le Paristanbul est un établissement LGBTQ+ friendly où tout le monde est accueilli chaleureusement."
             },
             {
-              title: "Comment commander par téléphone ?",
-              description: "Appelez le 01 42 33 49 79 pour passer votre commande et la récupérer directement au comptoir."
+              title: "Comment commander par téléphone ou WhatsApp ?",
+              description: "Appelez ou envoyez un message WhatsApp au  pour passer votre commande et la récupérer directement au comptoir."
             }
           ]}
         />
@@ -265,20 +270,23 @@ export default function HomePage() {
 
       <div id="contact-reserve-form" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="contact-reserve-form">
         <ContactReserveForm
-          label="Réservation"
-          title="Réservez votre table"
-          description="Pour une réservation ou à emporter, contactez-nous directement au 01 42 33 49 79 ou remplissez ce formulaire."
+          label="Réservation & Accès"
+          title="Réservez ou commandez"
+          description="Pour passer une commande par téléphone ou WhatsApp, ou pour nous rendre visite à Joinville-le-Pont, contactez-nous au ."
           submitText="Envoyer la demande"
           successText="Merci, votre demande a bien été transmise."
           sendingText="Envoi en cours..."
           errorText="Une erreur est survenue, réessayez."
           details={[
-            "37 Rue des Petits Carreaux, 75002 Paris",
+            "6 Rue Jean Mermoz, 94340 Joinville-le-Pont",
             "Ouvert 7j/7 jusqu'à 23h45",
-            "Tél : 01 42 33 49 79"
+            "Commandes & WhatsApp : "
           ]}
+          mapsHref="https://www.google.com/maps/dir/?api=1&destination=6+rue+jean+mermoz+Joinville+le+pont"
+          whatsappHref="https://wa.me/33699385995"
+          phoneHref=""
           imageAlt="Assiette artisanale kebab grillé au Paristanbul"
-          stickerText="Fait maison Paris"
+          stickerText="Joinville-le-Pont"
           labels={{
             name: "Nom complet",
             email: "Adresse e-mail",
