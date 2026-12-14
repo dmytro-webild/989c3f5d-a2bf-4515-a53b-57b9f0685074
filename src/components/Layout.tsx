@@ -49,7 +49,7 @@ export default function Layout() {
           emailLabel="Votre adresse email"
           emailPlaceholder="contact@leparistanbul.fr"
           submitText="S'inscrire"
-          imageSrc="https://img.b2bpic.net/free-photo/iskender-meat-doner-table-top-view_140725-364.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/iskender-meat-doner-table-top-view_140725-364.jpg?_wi=1"
           imageAlt="Assiette d'Iskender Kebab maison servi chaud au restaurant Le Paristanbul"
           caption="/La vraie tradition de la broche turque à Joinville-le-Pont"
           columns={[
