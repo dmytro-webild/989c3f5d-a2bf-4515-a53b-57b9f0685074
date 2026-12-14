@@ -36,7 +36,7 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
   { title: "Address", items: [{ label: "1824 West Division St, Chicago" }, { label: "Directions", href: "#" }] },
   { title: "Hours", items: [{ label: "8 AM to 4 PM" }, { label: "Every day of the week" }] },
   { title: "Contact", items: [{ label: "+1 773 555 0192", href: "tel:+17735550192" }, { label: "hello@crumbandbutter.com", href: "mailto:hello@crumbandbutter.com" }] },
-  { title: "Socials", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "Facebook", href: "#" }] },
+  { title: "Socials", items: [{ label: "Instagram (@restoran)", href: "https://instagram.com/restoran" }, { label: "Uber Eats", href: "#" }, { label: "Deliveroo", href: "#" }] },
   { title: "Pages", items: [{ label: "Menu", href: "#" }, { label: "Events", href: "#" }, { label: "Workshops", href: "#" }, { label: "Reserve a table", href: "#" }] },
 ];
 

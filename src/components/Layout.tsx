@@ -115,15 +115,19 @@ export default function Layout() {
               ]
             },
             {
-              title: "Restez connectés",
+              title: "Livraison & Social",
               items: [
                 {
-                  label: "Instagram",
-                  href: "#"
+                  label: "Disponible sur Uber Eats",
+                  href: "https://www.ubereats.com"
                 },
                 {
-                  label: "Facebook",
-                  href: "#"
+                  label: "Disponible sur Deliveroo",
+                  href: "https://deliveroo.fr"
+                },
+                {
+                  label: "Instagram : @restoran",
+                  href: "https://instagram.com/restoran"
                 }
               ]
             }
