@@ -26,20 +26,21 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="Kebab artisanal"
-          description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Commandes & WhatsApp : ."
+          description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Commandes : 09 51 96 84 77 | WhatsApp : 06 99 38 59 95."
           imageSrc="https://img.b2bpic.net/free-photo/top-view-lamb-doner-slices-placed-flatbread-with-green-salad-onions_140725-5141.jpg?_wi=2"
           imageAlt="lamb doner slices on flatbread"
           leftLabel="/Joinville-le-Pont"
-          rightLabel="/Tél & WhatsApp : 06 99 38 59 95"
+          rightLabel="/Tél : 09 51 96 84 77 | WhatsApp : 06 99 38 59 95"
           marquee={[
             "Kebab fait maison",
             "Grillades au charbon",
             "Broche artisanale",
-            "WhatsApp : "
+            "Commandes : 09 51 96 84 77",
+            "WhatsApp : 06 99 38 59 95"
           ]}
           primaryButton={{
-            text: "WhatsApp & Commandes : ",
-            href: "https://wa.me/33699385995"
+            text: "Commandes : 09 51 96 84 77",
+            href: "tel:0951968477"
           }}
           introDelay={3}
           handoff
@@ -101,8 +102,8 @@ export default function HomePage() {
             }
           ]}
           button={{
-            text: "Commander par WhatsApp )",
-            href: "https://wa.me/33699385995"
+            text: "Commandes Fixe : 09 51 96 84 77",
+            href: "tel:0951968477"
           }}
         />
       </div>
@@ -129,8 +130,8 @@ export default function HomePage() {
                 "Boisson fraîche au choix"
               ],
               cta: {
-                text: "Commander au ",
-                href: ""
+                text: "Commander au 09 51 96 84 77",
+                href: "tel:0951968477"
               }
             },
             {
@@ -262,7 +263,7 @@ export default function HomePage() {
             },
             {
               title: "Comment commander par téléphone ou WhatsApp ?",
-              description: "Appelez ou envoyez un message WhatsApp au  pour passer votre commande et la récupérer directement au comptoir."
+              description: "Appelez-nous au 09 51 96 84 77 ou envoyez un message WhatsApp au 06 99 38 59 95 pour passer votre commande et la récupérer directement au comptoir."
             }
           ]}
         />
@@ -272,7 +273,7 @@ export default function HomePage() {
         <ContactReserveForm
           label="Réservation & Accès"
           title="Réservez ou commandez"
-          description="Pour passer une commande par téléphone ou WhatsApp, ou pour nous rendre visite à Joinville-le-Pont, contactez-nous au ."
+          description="Pour passer une commande par téléphone (09 51 96 84 77) ou WhatsApp (06 99 38 59 95), ou pour nous rendre visite à Joinville-le-Pont, contactez-nous."
           submitText="Envoyer la demande"
           successText="Merci, votre demande a bien été transmise."
           sendingText="Envoi en cours..."
@@ -280,11 +281,12 @@ export default function HomePage() {
           details={[
             "6 Rue Jean Mermoz, 94340 Joinville-le-Pont",
             "Ouvert 7j/7 jusqu'à 23h45",
-            "Commandes & WhatsApp : "
+            "Tél. Fixe : 09 51 96 84 77",
+            "WhatsApp : 06 99 38 59 95"
           ]}
           mapsHref="https://www.google.com/maps/dir/?api=1&destination=6+rue+jean+mermoz+Joinville+le+pont"
           whatsappHref="https://wa.me/33699385995"
-          phoneHref=""
+          phoneHref="tel:0951968477"
           imageAlt="Assiette artisanale kebab grillé au Paristanbul"
           stickerText="Joinville-le-Pont"
           labels={{

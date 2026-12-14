@@ -114,7 +114,7 @@ const ContactReserveForm = ({
                 className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] transition-colors hover:border-primary hover:text-primary"
               >
                 <Phone className="size-4" />
-                <span>Commandes : </span>
+                <span>Commandes : 09 51 96 84 77</span>
               </a>
             )}
           </div>
