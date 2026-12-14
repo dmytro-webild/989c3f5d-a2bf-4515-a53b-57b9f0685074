@@ -27,7 +27,7 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Kebab artisanal"
           description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Commandes & WhatsApp : ."
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-lamb-doner-slices-placed-flatbread-with-green-salad-onions_140725-5141.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/top-view-lamb-doner-slices-placed-flatbread-with-green-salad-onions_140725-5141.jpg?_wi=2"
           imageAlt="lamb doner slices on flatbread"
           leftLabel="/Joinville-le-Pont"
           rightLabel="/Tél & WhatsApp : 06 99 38 59 95"
@@ -54,49 +54,49 @@ export default function HomePage() {
             {
               name: "Assiette Kebab",
               price: "12,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-chicken-kebab-with-tomato-sauce-served-with-yogurt-fries-pickles-vegetables_141793-2122.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-chicken-kebab-with-tomato-sauce-served-with-yogurt-fries-pickles-vegetables_141793-2122.jpg?_wi=2",
               imageAlt: "Assiette Kebab"
             },
             {
               name: "Sandwich Grec",
               price: "8,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-mini-cutlet-with-melted-cheese-chopped-vegetable-salad-pickles-sauceon-wooden-platter_140725-12174.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-mini-cutlet-with-melted-cheese-chopped-vegetable-salad-pickles-sauceon-wooden-platter_140725-12174.jpg?_wi=2",
               imageAlt: "Sandwich Grec"
             },
             {
               name: "Adana Kebab",
               price: "13,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-chicken-skewers-cutting-board-with-sauces-tomatoes_23-2148699115.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-chicken-skewers-cutting-board-with-sauces-tomatoes_23-2148699115.jpg?_wi=2",
               imageAlt: "High angle chicken skewers on cutting board with sauces and tomatoes"
             },
             {
               name: "Grillade Mixte",
               price: "17,80 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/chicken-kebab-tomato-pepper-sumakh-sauce_141793-16728.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/chicken-kebab-tomato-pepper-sumakh-sauce_141793-16728.jpg?_wi=2",
               imageAlt: "Chicken kebab tomato pepper sumakh sauce"
             },
             {
               name: "Chicken Curry",
               price: "13,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/beef-meat-slices-stew-tomato-sauce-with-onions-bell-peppers-served-white-plate-with-basilic-black-pepper_114579-188.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/beef-meat-slices-stew-tomato-sauce-with-onions-bell-peppers-served-white-plate-with-basilic-black-pepper_114579-188.jpg?_wi=2",
               imageAlt: "Chicken Curry"
             },
             {
               name: "Côtelettes Agneau",
               price: "15,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/roast-steak_1417-162.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/roast-steak_1417-162.jpg?_wi=2",
               imageAlt: "roast steak"
             },
             {
               name: "Iskender Kebab",
               price: "15,00 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-sweet-delicious-halva-yummy-eastern-sweet-dessert-inside-plate-dark-surface_140725-19810.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-sweet-delicious-halva-yummy-eastern-sweet-dessert-inside-plate-dark-surface_140725-19810.jpg?_wi=2",
               imageAlt: "Iskender Kebab"
             },
             {
               name: "Baklava Maison",
               price: "3,50 €",
-              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-pakhlava-wooden-platter-with-dry-figs-dates_114579-26489.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/caucasian-pakhlava-wooden-platter-with-dry-figs-dates_114579-26489.jpg?_wi=2",
               imageAlt: "Caucasian pakhlava on wooden platter with dry figs and dates."
             }
           ]}
@@ -177,20 +177,20 @@ export default function HomePage() {
             {
               value: "100%",
               label: "fait maison au quotidien",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-traditional-turkish-iskender-doner-with-yogurt-plate_140725-10333.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-traditional-turkish-iskender-doner-with-yogurt-plate_140725-10333.jpg?_wi=2",
               imageAlt: "Side view of traditional turkish iskender doner with yogurt on plate"
             },
             {
               value: "4.4",
               suffix: "/5",
               label: "note google (316 avis)",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-lule-kebab-with-red-onions-wooden-board_141793-1487.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-lule-kebab-with-red-onions-wooden-board_141793-1487.jpg?_wi=2",
               imageAlt: "Top view of lule kebab with red onions on a wooden board"
             },
             {
               value: "7j/7",
               label: "service continu à Joinville-le-Pont",
-              imageSrc: "https://img.b2bpic.net/free-photo/preparation-mexican-beef-stripes-with-vegetables-tortilla-healthy-lunch_23-2148042466.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/preparation-mexican-beef-stripes-with-vegetables-tortilla-healthy-lunch_23-2148042466.jpg?_wi=2",
               imageAlt: "Preparation of mexican beef stripes with vegetables in tortilla for healthy lunch"
             }
           ]}
