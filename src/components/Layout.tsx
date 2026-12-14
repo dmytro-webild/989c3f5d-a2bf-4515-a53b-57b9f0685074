@@ -8,6 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarSlashLinks
           brand="Le Paristanbul"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3N6SmftPupU40xvIHHV3Wv4Sn7e/uploaded-1797263063708-4m7m80lt.jpg"
           navItems={[
             {
               name: "Notre Carte",
@@ -31,8 +32,8 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Appeler l'équipe",
-            href: "#contact-reserve-form"
+            text: "WhatsApp : ",
+            href: "https://wa.me/33699385995"
           }}
           introDelay={3}
         />
@@ -50,17 +51,17 @@ export default function Layout() {
           submitText="S'inscrire"
           imageSrc="https://img.b2bpic.net/free-photo/iskender-meat-doner-table-top-view_140725-364.jpg"
           imageAlt="Assiette d'Iskender Kebab maison servi chaud au restaurant Le Paristanbul"
-          caption="/La vraie tradition de la broche turque au cœur de Paris 2ème"
+          caption="/La vraie tradition de la broche turque à Joinville-le-Pont"
           columns={[
             {
               title: "Adresse",
               items: [
                 {
-                  label: "37 Rue des Petits Carreaux, 75002 Paris"
+                  label: "6 Rue Jean Mermoz, 94340 Joinville-le-Pont"
                 },
                 {
-                  label: "Voir l'itinéraire sur Google Maps",
-                  href: "https://maps.google.com/?q=37+Rue+des+Petits+Carreaux+75002+Paris"
+                  label: "Itinéraire Google Maps",
+                  href: "https://www.google.com/maps/dir/?api=1&destination=6+rue+jean+mermoz+Joinville+le+pont"
                 }
               ]
             },
@@ -76,11 +77,15 @@ export default function Layout() {
               ]
             },
             {
-              title: "Contact",
+              title: "Commandes & WhatsApp",
               items: [
                 {
-                  label: "01 42 33 49 79",
-                  href: "tel:0142334979"
+                  label: "Tél : ",
+                  href: ""
+                },
+                {
+                  label: "WhatsApp : ",
+                  href: "https://wa.me/33699385995"
                 },
                 {
                   label: "contact@leparistanbul.fr",

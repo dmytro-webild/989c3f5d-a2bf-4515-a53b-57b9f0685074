@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { MapPin, Phone, MessageSquare, Navigation } from "lucide-react";
 import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
 import ToastedSticker from "@/components/kit/ToastedSticker";
@@ -24,6 +25,9 @@ type ContactReserveFormProps = {
   imageSrc?: string;
   imageAlt?: string;
   stickerText?: string;
+  mapsHref?: string;
+  whatsappHref?: string;
+  phoneHref?: string;
   ariaLabel?: string;
   className?: string;
 };
@@ -39,10 +43,13 @@ const ContactReserveForm = ({
   successText = "Thanks, we will confirm by email",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  details = ["1824 West Division St, Chicago", "Every day, 8 AM to 4 PM"],
+  details = ["6 Rue Jean Mermoz, 94340 Joinville-le-Pont", "Every day, 8 AM to 11:45 PM"],
   imageSrc = "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "Dining room with tall windows",
   stickerText = "say hello",
+  mapsHref = "https://www.google.com/maps/dir/?api=1&destination=6+rue+jean+mermoz+Joinville+le+pont",
+  whatsappHref = "https://wa.me/33699385995",
+  phoneHref = "",
   ariaLabel,
   className,
 }: ContactReserveFormProps) => {
@@ -76,6 +83,42 @@ const ContactReserveForm = ({
               {description}
             </motion.p>
           )}
+
+          {/* Quick Contact & Navigation CTAs */}
+          <div className="mt-6 flex flex-wrap gap-3">
+            {mapsHref && (
+              <a
+                href={mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary transition-colors hover:bg-primary hover:text-background"
+              >
+                <Navigation className="size-4" />
+                <span>Itinéraire Google Maps</span>
+              </a>
+            )}
+            {whatsappHref && (
+              <a
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-4 py-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-emerald-600 dark:text-emerald-400 transition-colors hover:bg-emerald-600 hover:text-white"
+              >
+                <MessageSquare className="size-4" />
+                <span>WhatsApp )</span>
+              </a>
+            )}
+            {phoneHref && (
+              <a
+                href={phoneHref}
+                className="inline-flex items-center gap-2 rounded-full border border-border px-4 py-2 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] transition-colors hover:border-primary hover:text-primary"
+              >
+                <Phone className="size-4" />
+                <span>Commandes : </span>
+              </a>
+            )}
+          </div>
+
           <motion.form
             onSubmit={form.onSubmit}
             initial={reduce ? false : { opacity: 0, y: 12 }}
@@ -116,11 +159,33 @@ const ContactReserveForm = ({
             </div>
           )}
         </div>
-        <div ref={photoRef} className="relative min-h-[26rem] lg:min-h-[36rem]">
+        <div ref={photoRef} className="relative min-h-[26rem] flex flex-col justify-between lg:min-h-[36rem]">
           <motion.div style={{ clipPath: reduce ? undefined : clipPath }} className="absolute inset-0">
             <ImageScrollParallax imageSrc={imageSrc} imageAlt={imageAlt} strength={0.18} className="aspect-auto size-full rounded-[var(--radius-image)]" />
           </motion.div>
           <ToastedSticker text={stickerText} glyph="heart" className="absolute -left-4 -top-6 size-24 lg:-left-10 lg:size-32" />
+          
+          {/* Map overlay card at bottom */}
+          <div className="relative z-10 m-4 mt-auto rounded-xl border border-border/50 bg-background/90 p-4 backdrop-blur-md">
+            <div className="flex items-start gap-3">
+              <div className="rounded-full bg-primary/10 p-2 text-primary">
+                <MapPin className="size-5" />
+              </div>
+              <div className="flex-1">
+                <p className="font-bold text-[length:var(--text-body)]">Le Paristanbul - Joinville-le-Pont</p>
+                <p className="text-[length:var(--text-small)] text-muted-foreground">6 Rue Jean Mermoz, 94340 Joinville-le-Pont</p>
+                <a
+                  href={mapsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-flex items-center gap-1.5 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-primary hover:underline"
+                >
+                  <Navigation className="size-3.5" />
+                  <span>Obtenir l'itinéraire sur Google Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
