@@ -8,7 +8,7 @@ export default function Layout() {
       <header data-webild-section="Header">
         <NavbarSlashLinks
           brand="Le Paristanbul"
-          logoSrc="https://storage.googleapis.com/webild/users/user_3N6SmftPupU40xvIHHV3Wv4Sn7e/uploaded-1797263063708-4m7m80lt.jpg"
+          logoSrc="https://storage.googleapis.com/webild/users/user_3N6SmftPupU40xvIHHV3Wv4Sn7e/uploaded-1797263808794-gkdoxa9w.jpg"
           navItems={[
             {
               name: "Notre Carte",
@@ -32,8 +32,8 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "WhatsApp : ",
-            href: "https://wa.me/33699385995"
+            text: "Commandes : 09 51 96 84 77",
+            href: "tel:0951968477"
           }}
           introDelay={3}
         />
@@ -80,11 +80,11 @@ export default function Layout() {
               title: "Commandes & WhatsApp",
               items: [
                 {
-                  label: "Tél : ",
-                  href: ""
+                  label: "Tél. Fixe : 09 51 96 84 77",
+                  href: "tel:0951968477"
                 },
                 {
-                  label: "WhatsApp : ",
+                  label: "WhatsApp : 06 99 38 59 95",
                   href: "https://wa.me/33699385995"
                 },
                 {
