@@ -26,13 +26,15 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="Kebab artisanal"
-          description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Commandes : 09 51 96 84 77 | WhatsApp : 06 99 38 59 95."
+          description="Grillades et kebabs faits maison au 6 Rue Jean Mermoz, Joinville-le-Pont. Disponible sur Uber Eats & Deliveroo. Commandes : 09 51 96 84 77 | WhatsApp : 06 99 38 59 95."
           imageSrc="https://img.b2bpic.net/free-photo/top-view-lamb-doner-slices-placed-flatbread-with-green-salad-onions_140725-5141.jpg?_wi=2"
           imageAlt="lamb doner slices on flatbread"
           leftLabel="/Joinville-le-Pont"
           rightLabel="/Tél : 09 51 96 84 77 | WhatsApp : 06 99 38 59 95"
           marquee={[
             "Kebab fait maison",
+            "Disponible sur Uber Eats & Deliveroo",
+            "Instagram @restoran",
             "Grillades au charbon",
             "Broche artisanale",
             "Commandes : 09 51 96 84 77",
@@ -262,6 +264,10 @@ export default function HomePage() {
               description: "Absolument. Le Paristanbul est un établissement LGBTQ+ friendly où tout le monde est accueilli chaleureusement."
             },
             {
+              title: "Comment se faire livrer ou nous suivre sur les réseaux ?",
+              description: "Le Paristanbul est disponible en livraison sur Uber Eats et Deliveroo. Suivez notre actualité sur Instagram avec le nom d'utilisateur @restoran !"
+            },
+            {
               title: "Comment commander par téléphone ou WhatsApp ?",
               description: "Appelez-nous au 09 51 96 84 77 ou envoyez un message WhatsApp au 06 99 38 59 95 pour passer votre commande et la récupérer directement au comptoir."
             }
@@ -281,6 +287,8 @@ export default function HomePage() {
           details={[
             "6 Rue Jean Mermoz, 94340 Joinville-le-Pont",
             "Ouvert 7j/7 jusqu'à 23h45",
+            "Disponible sur Uber Eats & Deliveroo",
+            "Instagram : @restoran",
             "Tél. Fixe : 09 51 96 84 77",
             "WhatsApp : 06 99 38 59 95"
           ]}
